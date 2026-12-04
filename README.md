@@ -1,4 +1,6 @@
 <picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./dark-mobile.svg">
+  <source media="(max-width: 640px)" srcset="./light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./light.svg">
   <img alt="Cem Deniz: App Developer & Shipper, Unreal Engine Developer, 3D Environment Artist, AI-Powered Builder. Based in Ankara, Turkey." src="./dark.svg" width="100%">
